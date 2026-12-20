@@ -15,3 +15,11 @@ An aviation telemetry analytics and flight-dynamics toolkit built in **Python & 
 * `scripts/airspace_kinematics_analyzer.py` — Computes specific energy altitude, climb/descent gradients (`ft/NM`), sector quadrants, and polar traffic plots.
 * `reports/airspace_kinematics_report.csv` — Full 31-aircraft kinematic and squitter-rate telemetry dataset.
 * `reports/airspace_kinematics_dashboard.png` — 4-panel polar heading rose, airspace quadrant, flight gradient, and kinetic energy dashboard.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
